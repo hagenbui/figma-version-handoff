@@ -1,0 +1,6 @@
+{
+  "name": "figma-version-handoff",
+  "description": "Compare two versions of an app's screens in Figma and hand the differences to developers as a change board, a change list, or a check against a product sheet.",
+  "author": { "name": "Hagen Bui" },
+  "repository": "https://github.com/hagenbui/figma-version-handoff"
+}

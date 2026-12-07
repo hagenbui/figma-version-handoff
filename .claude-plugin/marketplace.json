@@ -1,0 +1,11 @@
+{
+  "name": "figma-version-handoff",
+  "owner": { "name": "Hagen Bui" },
+  "plugins": [
+    {
+      "name": "figma-version-handoff",
+      "source": "./",
+      "description": "Compare two versions of an app's screens in Figma and hand the differences to developers as a change board, a change list, or a check against a product sheet."
+    }
+  ]
+}
